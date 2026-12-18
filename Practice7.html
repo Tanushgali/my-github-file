@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: rgb(97, 202, 223);
+}
+header{
+    text-align: center;
+    background-color: rgb(226, 43, 141);
+    padding: 20px;
+    color: white;
+}
+header p{
+    color: black;
+}
+nav{
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 10px;
+}
+.section{
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 30px;
+}
+img{
+    padding: 20px;
+    box-shadow: 10px 10px 7px gray;
+    border-radius:40px;
+}
+.section h3{
+    font-style: italic;
+    font-size: 25px;
+}
+.section p{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
+}
+@media(min-width:600px){
+   .main{
+     grid-template-columns: 1fr 1fr;
+   }
+}
+@media(min-width:900px){
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Responsive Web Design</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit distinctio odio quae alias. Mollitia aliquid tempore repellat, illo voluptas nesciunt reprehenderit magni delectus officiis consectetur consequatur quae incidunt, impedit ad.</p>
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">service</a>
+        <a href="">Contact Us</a>
+    </nav>
+    <main>
+        <div class="main">
+            <div class="section">
+                <img src="https://picsum.photos/id/237/200/300" alt="">
+                <h3>Dog</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptate cumque maiores sint beatae aliquam, quisquam nihil eveniet doloribus similique, ab odio. Iusto quia tenetur saepe odio iure velit, dolorem deleniti!</p>
+
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/seed/picsum/200/300" alt="">
+                <h3>Static Random Image</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel culpa rerum dicta deleniti earum, labore ipsa distinctio doloribus voluptatibus. Quia magni modi maiores esse unde rerum est rem laborum repudiandae?</p>
+
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/200/300?grayscale" alt="">
+                <h3>Grayscale</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam placeat eos, nemo distinctio consectetur amet consequatur, ea autem ducimus quod ab neque dolorum iure iste voluptates inventore ipsam sequi! Iusto.</p>
+
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/200/300/?blur" alt="">
+                <h3>Blur</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Omnis doloremque illum quisquam dolorum? Repellendus recusandae omnis voluptatem earum sequi neque suscipit fugiat quasi! Minus, iure inventore. Quas quidem quia dolores.</p>
+
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/id/870/200/300?grayscale&blur=2" alt="">
+                <h3>Advanced Usage</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas autem dicta quas, cum dolore quidem perspiciatis optio, nihil recusandae quia vitae iste iure? Aliquid, repellat iure molestiae minus deserunt ex.</p>
+
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <p>@copy right college student made this project. Address KLe campus 1 year 2nd semestar students 💀</p>
+    </footer>
+</body>
+</html>
